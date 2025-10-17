@@ -1,0 +1,14 @@
+C:\Users\Alt\Desktop\ToDock\bin\Release\net9.0\ToDock.exe
+C:\Users\Alt\Desktop\ToDock\bin\Release\net9.0\ToDock.deps.json
+C:\Users\Alt\Desktop\ToDock\bin\Release\net9.0\ToDock.runtimeconfig.json
+C:\Users\Alt\Desktop\ToDock\bin\Release\net9.0\ToDock.dll
+C:\Users\Alt\Desktop\ToDock\bin\Release\net9.0\ToDock.pdb
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.AssemblyInfoInputs.cache
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.AssemblyInfo.cs
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.csproj.CoreCompileInputs.cache
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.dll
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\refint\ToDock.dll
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.pdb
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ToDock.genruntimeconfig.cache
+C:\Users\Alt\Desktop\ToDock\obj\Release\net9.0\ref\ToDock.dll
